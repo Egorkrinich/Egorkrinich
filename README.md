@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Hi, I'm Egor!
 
-<!--
-**Egorkrinich/Egorkrinich** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 I'm learning web development and creating clean and simple websites.
 
-Here are some ideas to get you started:
+🛠 Technologies i use
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML • CSS (Flexbox, Grid, Responsive design)
+- JavaScript (basic DOM, simple interactive elements, Swiper.js)
+- Git & GitHub - basic commands and puslish project
+
+## 🚀 Projects
+- 🍕 [Aprycot Restourant](https://egorkrinich.github.io/Aprycot-landing-page/)
+- 🏠 [Hounter real estate](https://egorkrinich.github.io/Hounter-landing-page/)
+- 🎨 [Kurtis Learning Platform](https://egorkrinich.github.io/Kurtis-Classrom-landing-page/)
+
+## 📫 Contact me
+[Telegram](https://t.me/Egor_krinich) • [Email](mailto:egor.krinichny@gmail.com)
